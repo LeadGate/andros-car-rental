@@ -37,7 +37,7 @@ const ParkingOnAndros = () => {
     "description": "Parking a rental car on Andros is easiest when you match the town, the time of day, and the local rules. Chora uses a pedestrianised centre with parking",
     "url": "https://andros-car-rental.com/parking-on-andros",
     "datePublished": "2026-04-25",
-    "dateModified": "2026-04-25",
+    "dateModified": "2026-11-27",
     "publisher": {
       "@type": "Organization",
       "name": "Andros Car Rental",
@@ -82,7 +82,7 @@ const ParkingOnAndros = () => {
           <p className="text-gray-700 mb-4 leading-relaxed">The Embirikou approach lot is smaller and closer to the pedestrian zone, and it may operate as a paid blue-zone area in July and August. Drivers should check vertical signs carefully, because a wrong-day stop can lead to a fine under Law 5209/2025.</p>
           <InfoBox><p>💡 <strong>Tip:</strong> Park once in Upper Chora, then walk to Kato Kastro, the Goulandris Museum, and the old centre in one loop to avoid repeated short trips through the restricted streets.</p></InfoBox>
           <WarningBox><p>⚠️ <strong>Warning:</strong> Chora’s historic core is not a place for “quick stops”; a vehicle left past the no-entry signs can be ticketed and may also block access for residents and service traffic.</p></WarningBox>
-          <p className="text-gray-700 mb-4 leading-relaxed">The Lower Castle, or Kato Kastro, was built in 1207 by the Venetian nobleman Marino Dandolo and was damaged by German bombing in 1943. Today, the site is reached on foot via its arched bridge, so parking outside the pedestrian area is the correct approach for any cultural visit.</p>
+          <p className="text-gray-700 mb-4 leading-relaxed">The Lower Castle, or Kato Kastro, was built by the Venetian nobleman Marino Dandolo during his reign as the first Latin ruler of Andros (1207–1238/43, per the Greek Ministry of Culture) and was damaged by German bombing in 1943. Today, the site is reached on foot via its arched bridge, so parking outside the pedestrian area is the correct approach for any cultural visit.</p>
       </Section>
 
       <Section
@@ -107,7 +107,7 @@ const ParkingOnAndros = () => {
       >
           <p className="text-gray-700 mb-4 leading-relaxed">Gavrio Port is the main ferry gateway to Andros in the Cyclades, and the parking pattern follows the ferry pulse. Spaces around the quay are usually full 60 to 90 minutes before sailings, especially when arrivals and departures connect with Rafina port and the wider South Aegean ferry network. The <a href="/gavrio-port-pickup-guide/" className="text-primary underline hover:text-accent">Gavrio handover logistics</a> walk through the inspection and queueing in detail.</p>
           <h3 className="text-xl font-bold mt-6 mb-3">Drop-off before a ferry</h3>
-          <p className="text-gray-700 mb-4 leading-relaxed">Drivers returning a rental car should plan to arrive at least 90 minutes before departure, because vehicle inspection and handover usually take 10 to 15 minutes. On busy Fridays, ferry queues can add another 30 minutes or more, so the safest approach is to build in extra time for Gavrio Port traffic and the EO Andros provincial road.</p>
+          <p className="text-gray-700 mb-4 leading-relaxed">Golden Star Ferries, SeaJets and Fast Ferries all ask for vehicles at the loading area 60 minutes before departure, so drivers returning a rental car should plan to arrive at least 90 minutes before departure, because vehicle inspection and handover usually take 10 to 15 minutes. On busy Fridays, ferry queues can add another 30 minutes or more, so the safest approach is to build in extra time for Gavrio Port traffic and the EO Andros provincial road.</p>
           <h3 className="text-xl font-bold mt-6 mb-3">Long-stay parking</h3>
           <p className="text-gray-700 mb-4 leading-relaxed">Overnight parking in Gavrio is usually possible in the town centre, which sits roughly 200 to 400 metres back from the quay. Ask the rental agency in advance, because some operators can place the car in a private lot at no extra charge.</p>
           <InfoBox><p>💡 <strong>Tip:</strong> If your ferry is early, return the car the previous afternoon and sleep near the port; this reduces stress if meltemi winds or traffic slow the drive from Batsi or Chora.</p></InfoBox>
@@ -120,7 +120,7 @@ const ParkingOnAndros = () => {
         alt
       >
           <p className="text-gray-700 mb-4 leading-relaxed">Ormos Korthiou is calmer than Chora, Batsi, and Gavrio, and parking is usually informal and easier outside July and August. The port mole has recently been extended, which has improved manoeuvring space for visitors arriving by car or by yacht. For travellers exploring Korthi, marina-side parking is often free and usually easier than in the island’s busier western towns.</p>
-          <p className="text-gray-700 mb-4 leading-relaxed">Most rental agencies can also arrange delivery to Korthi, including Avance, Andros Car Rental, Andros Rent a Car, Escape in Andros, Andros Car Hire, George's Rent-A-Car, Paradise Andros Cars, Colours Rent A Car, Captains Holidays, Drive + Ride, Tassos Rent a Car, and Euro Rent a Car (Anna Vrettou), though a small surcharge may apply.</p>
+          <p className="text-gray-700 mb-4 leading-relaxed">Several rental agencies advertise island-wide delivery to hotels and addresses, so Korthi delivery can usually be arranged on request with companies including Avance, Andros Car Rental, Andros Rent a Car, Escape in Andros, Andros Car Hire, George's Rent-A-Car, Paradise Andros Cars, Colours Rent A Car, Captains Holidays, Drive + Ride, Tassos Rent a Car, and Euro Rent a Car (Anna Vrettou), though a small surcharge may apply; Avance lists Korthio among its served locations, and the others should confirm Korthi when you book.</p>
           <InfoBox><p>💡 <strong>Tip:</strong> Korthi works well as a base for trips toward Kochylou, Sineti, and the southern beaches when you want easier parking than in Batsi or Chora.</p></InfoBox>
       </Section>
 
@@ -130,8 +130,8 @@ const ParkingOnAndros = () => {
         icon={<Car className="w-6 h-6" />}
         title="Law 5209/2025 — Fines, Plate Removal, and Rental-Car Consequences"
       >
-          <InfoBox><p>Law 5209/2025 sets the enforcement framework for parking violations on Andros, and local police can act quickly on improper parking. Standard fines commonly range from €30 to €150 for blue-zone errors, solid-line parking, or obstructing driveways; blocking a disabled-access ramp costs €150 plus a 60-day licence and 70-day registration withdrawal, while Hellenic Police can remove licence plates until payment is made at a police precinct.</p></InfoBox>
-          <p className="text-gray-700 mb-4 leading-relaxed">The legal basis for the current enforcement approach is Law 4850/2021 Article 25 §3, published in Government Gazette A 208 on 5 Nov 2021, which underpins the road-safety and enforcement structure still applied in 2025. For rental drivers, the practical consequence is simple: the fine is paid first, and the car cannot be treated as fully clear until the local process is completed.</p>
+          <InfoBox><p>Law 5209/2025 sets the enforcement framework for parking violations on Andros, and local police can act quickly on improper parking. Standard fines commonly range from €30 to €150 for blue-zone errors, solid-line parking, or obstructing driveways; blocking a disabled-access ramp costs €150 plus a 60-day licence and 70-day registration withdrawal, while Hellenic Police can remove the vehicle’s plates and registration papers on the spot when a licence cannot be withdrawn immediately.</p></InfoBox>
+          <p className="text-gray-700 mb-4 leading-relaxed">The legal basis for the parking rules and penalties is Article 38 of Law 5209/2025 (Government Gazette A 100, 13 June 2025), read with Articles 106–108. Checked November 2026 against the Gazette text: an ordinary parking offence under Article 38 is category E1 and costs €30, and where the code adds a measure (for example blocking a driveway) it is a 10-day licence withdrawal; parking on a pavement, square or pedestrian area is E2-B, €150 plus 20 days; a disabled bay or ramp is E2-B plus the anti-social category, which means €150, 60 days off the licence and 70 days off the registration documents and plates; blocking a bus or public-transport route is €350. Motorcycles and mopeds pay half. For rental drivers, the lessee named in the rental contract is treated as the offender (Art. 38 §13), and where plates and papers are taken on the spot, Article 38 §21 says they are returned on presenting the rental agreement, so the car cannot be treated as fully clear until that is done.</p>
           <WarningBox><p>⚠️ <strong>Warning:</strong> Parking fines are separate from insurance terms, so CDW, SCDW, FDW, zero excess, and full coverage do not automatically cover a parking violation or a plate seizure.</p></WarningBox>
       </Section>
 

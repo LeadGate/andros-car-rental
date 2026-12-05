@@ -70,7 +70,7 @@ const Footer = () => (
         <p className="text-center mb-3 opacity-70">
           Affiliate disclosure: This site contains affiliate links. When you book through our links, we may earn a small commission at no extra cost to you.
         </p>
-        <p className="text-center mb-3 opacity-50 text-xs">Last updated: November 2026</p>
+        <p className="text-center mb-3 opacity-50 text-xs">Last updated: December 2026</p>
         <p className="text-center m-0">
           &copy; {new Date().getFullYear()} andros-car-rental.com &middot; All rights reserved
         </p>

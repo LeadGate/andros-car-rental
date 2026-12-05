@@ -108,10 +108,10 @@ const Index = () => {
 
       <Section
         icon={<Car className="w-6 h-6" />}
-        title="[Gavrio Port Pickup](/gavrio-port-pickup) and Island Rental Agencies"
+        title="Gavrio Port Pickup and Island Rental Agencies"
         alt
       >
-          <p className="text-gray-700 mb-4 leading-relaxed">Most Andros rentals begin at Gavrio Port, because the ferry from Rafina port arrives there and local agents usually meet passengers in the port area with a name sign. During summer, Andros can receive multiple ferries within a short window, so pre-booking matters for the handover time and for the car class you actually want. The route from Gavrio to Batsi, Chora, and Korthi follows the EO Andros provincial road, so the pickup point is also the best place to inspect tyres, brakes, and air-conditioning before leaving the port.</p>
+          <p className="text-gray-700 mb-4 leading-relaxed">Most Andros rentals begin at <a href="/gavrio-port-pickup/" className="text-primary underline hover:text-accent">Gavrio Port</a>, because the ferry from Rafina port arrives there and local agents usually meet passengers in the port area with a name sign. During summer, Andros can receive multiple ferries within a short window, so pre-booking matters for the handover time and for the car class you actually want. The route from Gavrio to Batsi, Chora, and Korthi follows the EO Andros provincial road, so the pickup point is also the best place to inspect tyres, brakes, and air-conditioning before leaving the port.</p>
           <CompanyCard><p><strong>Avance:</strong> Avance combines a national brand structure with local delivery at Gavrio Port, and the practical value is a wider support system plus familiar insurance wording such as CDW, SCDW, and preauthorisation on the card.</p></CompanyCard>
           <CompanyCard><p><strong>Andros Car Rental:</strong> Andros Car Rental focuses on island-specific advice, and the main advantage is route guidance for Stenies, Apoikia, Mesathouri, Menites, and Chora, where road width and gradients can affect what car class is sensible.</p></CompanyCard>
           <CompanyCard><p><strong>Andros Rent a Car:</strong> Andros Rent a Car, often linked with Colours Rent A Car, usually competes on shoulder-season value, and the strongest offer is often a budget Fiat Panda, Hyundai i10, or Peugeot 208 delivered close to the port.</p></CompanyCard>

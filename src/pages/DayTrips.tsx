@@ -37,7 +37,7 @@ const DayTrips = () => {
     "description": "Andros day trips work best when you plan by road type, not just by map distance. The island sits in the Cyclades in the South Aegean, but its interior is",
     "url": "https://andros-car-rental.com/day-trips-from-andros",
     "datePublished": "2026-04-25",
-    "dateModified": "2026-04-25",
+    "dateModified": "2026-12-13",
     "publisher": {
       "@type": "Organization",
       "name": "Andros Car Rental",
@@ -193,7 +193,7 @@ const DayTrips = () => {
             <li><strong>Best timing:</strong> Use the Korthi day before a late ferry rather than a tight same-day departure</li>
           </ul>
           <InfoBox><p>💡 <strong>Tip:</strong> If your return ferry leaves from Gavrio Port, plan the final fuel top-up in Batsi or near Chora so you do not compress refuelling into the last hour before boarding.</p></InfoBox>
-          <WarningBox><p>⚠️ <strong>Warning:</strong> Under Law 4850/2021 Article 25 §3 and Government Gazette A 208 (5 Nov 2021), the legal framework for rental use and road responsibility matters if a vehicle is taken onto an unsuitable surface, and insurers may apply exclusions even when the booking looks comprehensive.</p></WarningBox>
+          <WarningBox><p>⚠️ <strong>Warning:</strong> Rental contracts, not Greek licence law, decide your cover if a vehicle is taken onto an unsuitable surface: Law 4850/2021 Article 25 (Government Gazette A 208, 5 Nov 2021) deals with driving licences, including recognition of some non-EU licences, not with rental insurance, and insurers may apply exclusions even when the booking looks comprehensive.</p></WarningBox>
       </Section>
 
       <section className="container max-w-4xl py-10">
